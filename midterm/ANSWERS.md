@@ -11,7 +11,7 @@
 
 | Question | Answer |
 | --- | --- |
-| What is the goal of the Digital Twin? | _Your answer here._ |
+| What is the goal of the Digital Twin? | _do analysis_ |
 | What questions can it answer? | _Your answer here._ |
 | What is positive? | _Your answer here._ |
 | What would you have done differently? | _Your answer here._ |
