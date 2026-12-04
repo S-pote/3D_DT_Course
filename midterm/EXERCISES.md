@@ -18,7 +18,7 @@ The exercises count for 5% of the final grade (results 2% + reflection 3%). Comp
 
 ## Chosen track
 
-- [ ] **Track A – no programming:** the 5 initial exercises
+- [X] **Track A – no programming:** the 5 initial exercises
 - [ ] **Track B – advanced (programming needed):** cross-domain digital twin and sensor data integration
 - [ ] **Bonus:** I completed both tracks
 
@@ -26,22 +26,23 @@ The exercises count for 5% of the final grade (results 2% + reflection 3%). Comp
 
 ## Track A – no programming
 
-### Exercise A1: _name of the exercise_
+### Exercise A1: _Visualizing existing data_
 
 **Result**
 
 ![Exercise A1 result](figures/track-a/a1_result.png)
-
+https://github.com/S-pote/3D_DT_Course/commit/1c4e1166574d09c1ff7e995fc85da2ddd101abb4
+https://github.com/S-pote/3D_DT_Course/tree/main/midterm/EX_1
 _Optional: link to an output file or online result._
 
 **Reflection**
 
 - **What did you do?**
-  _Your answer here._
+  _I used TerraSculptor and Blender to visualise AHN elevation data and 3DBAG building data, respectively. I downloaded the terrain data and cropped it to my area of interest (AOI). I also downloaded the existing 3D building blocks covering the same area._
 - **What did you struggle with, and how did you solve it?**
-  _Your answer here._
+  _I did not encounter any major difficulties during this exercise. I followed the tutorial, and the steps worked as expected._
 - **How useful is it for your own digital twin? Will you use it in your final?**
-  _Your answer here._
+  _This exercise is useful for my digital twin because it provides an understanding of how to visualise existing terrain and building data in 3D. The AHN terrain and 3DBAG building blocks could be useful for creating the surrounding context._
 
 ### Exercise A2: _name of the exercise_
 
