@@ -32,6 +32,7 @@ The exercises count for 5% of the final grade (results 2% + reflection 3%). Comp
 
 ![Exercise A1 result](figures/track-a/a1_result.png)
 https://github.com/S-pote/3D_DT_Course/commit/1c4e1166574d09c1ff7e995fc85da2ddd101abb4
+https://github.com/S-pote/3D_DT_Course/blob/main/midterm/figures/track-a/EX_1_1.png
 https://github.com/S-pote/3D_DT_Course/tree/main/midterm/EX_1
 _Optional: link to an output file or online result._
 
@@ -44,73 +45,77 @@ _Optional: link to an output file or online result._
 - **How useful is it for your own digital twin? Will you use it in your final?**
   _This exercise is useful for my digital twin because it provides an understanding of how to visualise existing terrain and building data in 3D. The AHN terrain and 3DBAG building blocks could be useful for creating the surrounding context._
 
-### Exercise A2: _name of the exercise_
+### Exercise A2: _QGIS to Blender_
 
 **Result**
 
 ![Exercise A2 result](figures/track-a/a2_result.png)
-
+https://github.com/S-pote/3D_DT_Course/blob/main/midterm/figures/track-a/EX_2.png
+https://github.com/S-pote/3D_DT_Course/tree/main/midterm/EX_2
 _Optional: link to an output file or online result._
 
 **Reflection**
 
 - **What did you do?**
-  _Your answer here._
+  _I started in QGIS by selecting the site where we are proposing a new building for this exercise. I created its outline using the polygon tool and then imported the shapefile into Blender._
 - **What did you struggle with, and how did you solve it?**
-  _Your answer here._
+  _Along with the shapefile, I also imported a screenshot of the surrounding area as a background reference. Since it was an image, Blender could not recognise geographical reference points to position it accurately. I resolved this by manually adjusting the image through rotation and scaling until it aligned with the imported polygon._
 - **How useful is it for your own digital twin? Will you use it in your final?**
-  _Your answer here._
+  _I may not directly use this workflow in my final digital twin because my project focuses on the existing surroundings rather than proposing a new building. However, the exercise helped me understand how spatial data from QGIS can be transferred into Blender for 3D modelling._
 
-### Exercise A3: _name of the exercise_
+### Exercise A3: _3D building in Blender_
 
 **Result**
 
 ![Exercise A3 result](figures/track-a/a3_result.png)
-
+https://github.com/S-pote/3D_DT_Course/blob/main/midterm/figures/track-a/EX_3.png
+https://github.com/S-pote/3D_DT_Course/tree/main/midterm/EX_3
 _Optional: link to an output file or online result._
 
 **Reflection**
 
 - **What did you do?**
-  _Your answer here._
+  _I used the building footprint imported in the previous exercise and converted it into a 3D model by extruding the geometry in Blender. I also used the loop cut and subdivide tools to modify the geometry._
 - **What did you struggle with, and how did you solve it?**
-  _Your answer here._
+  _I had difficulty closing the faces. After extrusion, the bottom face was missing, leaving the mesh open rather than solid. I solved this by selecting the boundary vertices and using the F (Fill) command to create the missing face and close the mesh._
 - **How useful is it for your own digital twin? Will you use it in your final?**
-  _Your answer here._
+  _I am not planning to create a new building for my digital twin, so I may not directly use this modelling workflow. However, understanding extrusion and mesh editing is useful for making adjustments to existing 3D building models if needed._
 
-### Exercise A4: _name of the exercise_
+### Exercise A4: _OSM to 3D model_
 
 **Result**
 
 ![Exercise A4 result](figures/track-a/a4_result.png)
-
+https://github.com/S-pote/3D_DT_Course/blob/main/midterm/figures/track-a/EX_4.png
+https://github.com/S-pote/3D_DT_Course/tree/main/midterm/EX_4
 _Optional: link to an output file or online result._
 
 **Reflection**
 
 - **What did you do?**
-  _Your answer here._
+  _I downloaded the attributes within my area of interest using the QuickOSM plugin in QGIS and then imported the data into Blender for 3D visualisation._
 - **What did you struggle with, and how did you solve it?**
-  _Your answer here._
+  _While running the query in QuickOSM, I encountered an API error that prevented the data from downloading. I searched for the error and found that it could be a temporary server issue. I tried again after some time, and the download worked successfully._
 - **How useful is it for your own digital twin? Will you use it in your final?**
-  _Your answer here._
+  _This exercise is useful for my digital twin. OSM data can help identify and represent surrounding features such as roads, pathways and other elements of the neighbourhood. _
 
-### Exercise A5: _name of the exercise_
+### Exercise A5: _Twinmotion_
 
 **Result**
 
 ![Exercise A5 result](figures/track-a/a5_result.png)
-
+https://github.com/S-pote/3D_DT_Course/blob/main/midterm/figures/track-a/Ex_5.png
+https://github.com/S-pote/3D_DT_Course/tree/main/midterm/EX_5
 _Optional: link to an output file or online result._
 
 **Reflection**
 
 - **What did you do?**
-  _Your answer here._
+  _I imported the OSM features, building models and landscape into Twinmotion and visualised them together to create a 3D representation of the area._
 - **What did you struggle with, and how did you solve it?**
-  _Your answer here._
+  _I had difficulty aligning the building models with the OSM features in Twinmotion. I went back to Blender, where I found it easier to adjust their positions. After making the adjustments, I prepared the landscape and other elements together in one file and imported them into Twinmotion._
 - **How useful is it for your own digital twin? Will you use it in your final?**
-  _Your answer here._
+  _YI am not yet sure how I will use Twinmotion in my final digital twin. However, it could be useful for general 3D visualisation and shadow simulation. I will explore its usefulness further._
 
 ---
 
