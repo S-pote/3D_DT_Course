@@ -1,73 +1,82 @@
+------------------------------------------------------------------------
+
+editor_options: markdown: wrap: sentence ---
+
 # Midterm Assignment – Answer Sheet
 
-**Student name:** _your name_
-**Date:** _submission date_
+**Student name:** \* Sonika Pote Shrestha \* **Date:** *submission date*
 
 ## Preparation: existing Digital Twins
 
-### Example 1: _name of the Digital Twin_
+### Example 1: \* Morrisville's Award-Winning Development Scenarios. \*
 
-**Link for access:** _URL_
-
-| Question | Answer |
-| --- | --- |
-| What is the goal of the Digital Twin? | _do analysis_ |
-| What questions can it answer? | _Your answer here._ |
-| What is positive? | _Your answer here._ |
-| What would you have done differently? | _Your answer here._ |
-| Who are the target audience and stakeholders? | _Your answer here._ |
-| How are outcomes measured? | _Your answer here._ |
-
-### Example 2: _name of the Digital Twin_
-
-**Link for access:** _URL_
+**Link for access:** \_ <https://www.esri.com/en-us/lg/industry/government/stories/morrisville-case-study> \_
 
 | Question | Answer |
-| --- | --- |
-| What is the goal of the Digital Twin? | _Your answer here._ |
-| What questions can it answer? | _Your answer here._ |
-| What is positive? | _Your answer here._ |
-| What would you have done differently? | _Your answer here._ |
-| Who are the target audience and stakeholders? | _Your answer here._ |
-| How are outcomes measured? | _Your answer here._ |
+|----|----|
+| What is the goal of the Digital Twin? | \* The goal of the digital twin is to help the Town of Morrisville decide how to develop its Town Centre. It is created to visualise and compare two different development scenarios so that town officials and residents could make informed decisions.\* |
+| What questions can it answer? | \* It can answer how different development scenarios would look in 3D and help compare low-density and high-density development. It can also provide information about building heights, land-use areas, floor area ratio (FAR), number of housing units, parking requirements, development costs and potential population.\* |
+| What is positive? | \* The positive aspect is that the digital twin allows users to visualise and compare different development scenarios before construction. It combines 3D models with quantitative information and provides an interactive viewer where residents and town officials can explore the proposed developments. It also helped the town reach an agreement on its future development.\* |
+| What would you have done differently? | \* I would have included additional environmental indicators, such as sunlight, shadows to understand how different development scenarios could affect the surrounding environment. These aspects were not specifically included in the indicators described in the case study.\* |
+| Who are the target audience and stakeholders? | \* The main target audience is the town officials, elected representatives and local residents who need to understand and evaluate the proposed development scenarios. The stakeholders involved include the Town of Morrisville, Houseal Lavigne (the urban-planning consulting firm), the development community and local residents\* |
+| How are outcomes measured? | \* The outcomes are measured using indicators such as land-use area, floor area ratio (FAR), number of dwelling units, required parking, parking supply, development costs and potential population. These indicators are displayed in dashboards in CityEngine to provide quantitative information and allow comparison between the two development scenarios. The town officials ultimately selected Scenario B, the higher-density development option.\* |
+
+### Example 2: \* Sunlight as a common good. A comparative study of the overshadowing of public spaces adjacent to contemporary multifamily housing developments based on the Wrocław example \*
+
+**Link for access:** \_ <https://www.researchgate.net/publication/397943584_Sunlight_as_a_common_good_A_comparative_study_of_the_overshadowing_of_public_spaces_adjacent_to_contemporary_multifamily_housing_developments_based_on_the_Wroclaw_example> \_
+
+| Question | Answer |
+|----|----|
+| What is the goal of the Digital Twin? | \* The goal of the digital twin is to analyse overshadowing of open spaces (OSs) by contemporary multifamily residential developments in Poland, based on the example of Wrocław. It aims to identify which types of urban layouts and building arrangements cause more overshadowing.\* |
+| What questions can it answer? | \* It can answer which urban layouts and building arrangements affect the amount of shadow cast on nearby open spaces and which type of open space (small, courtyard, large) is more affected by overshadowing in this example.\* |
+| What is positive? | \* The positive aspect is that it compares overshadowing with building density and the characteristics of open spaces. By analysing more than 150 open spaces, it identifies relationships between urban form and sunlight availability.\* |
+| What would you have done differently? | \* I would have selected several dates throughout the year. This would help show seasonal variations in sunlight and provide a more complete yearly overview.\* |
+| Who are the target audience and stakeholders? | \* The main target audience is the town officials, elected representatives and local residents who need to understand and evaluate the proposed development scenarios. The stakeholders involved include the Town of Morrisville, Houseal Lavigne (the urban-planning consulting firm), the development community and local residents \* |
+| How are outcomes measured? | \* The study uses 3D building models in Revit and its Solar studies tool to simulate shadows on 21 March, from 8 AM to 6 PM, at 30-minute intervals. Outcomes are measured by the number of hours of direct sunlight and the percentage of each open space receiving sunlight. The results are also compared with BRE(Building Research Establishment) guidance, which recommends that at least 50% of an open space should receive at least two hours of sunlight.\* |
 
 ## 1. Decision Making
 
 ### 1.1 Your study case
 
-**Study case:** _Your answer here._
+**Study case:** \* Scenario-Based Digital Twin For Analysing The Impact Of Building Height On Urban Shadows: Case Study Of ITC Hotel Enschede.\*
 
 **What is your Digital Twin goal?**
 
-_Your answer here._
+- Cities are constantly changing. Buildings become old, and sometimes their existing structure, use or position may no longer meet the needs of the city. At such times, redevelopment becomes necessary. However, redevelopment should not only consider the building itself but also its impact on the surrounding area. This Digital Twin aims to help the municipality understand how changes to an existing building can affect the surrounding built environment, with a particular focus on overshadowing. The case study focuses on the ITC Hotel in Enschede, which is an older building constructed around the 1970s and one of the taller structures in its surroundings. When the time comes to redevelop this building, the municipality may have to consider different options, such as renovation, demolition or replacement with a new building. Before making such decisions, it is useful to understand how different building heights could affect sunlight exposure in the surrounding area. Detailed architectural designs and simulations can be expensive and time-consuming. Therefore, a simple scenario-based Digital Twin can provide an initial understanding before moving towards detailed design. The main goal is to allow the municipality to explore different building-height scenarios and see how the resulting shadows affect nearby buildings and open spaces. This can help the municipality establish suitable guidelines for future development and help architects understand the surrounding context when preparing their building designs. The overall aim is to encourage redevelopment that considers not only the proposed building but also the surrounding environment, giving different parts of the city a fair opportunity to receive sunlight.\*
 
 **What questions can your Digital Twin answer?**
 
-- _Your answer here._
+- 
+
+  - The Digital Twin aims to examine how changes in the height of the ITC Hotel affect shadows in the surrounding area, including nearby buildings and open spaces. It will compare different building-height scenarios to understand how the extent of overshadowing changes when the building height is increased or reduced. The analysis will help identify which scenario provides better sunlight exposure and support the municipality in establishing guidelines for future building development.\*
 
 **Who are your target audience and stakeholders?**
 
 Add one row for each stakeholder.
 
 | Stakeholder | Who are they? | What would make them happy? | What do they demand from a Digital Twin? | Geoinformation literacy (low / medium / high) | Domain knowledge of the theme (low / medium / high) |
-| --- | --- | --- | --- | --- | --- |
-| _Name_ | _Your answer here._ | _Your answer here._ | _Your answer here._ | _Level and short reason_ | _Level and short reason_ |
+|----|----|----|----|----|----|
+| \* Municipality\* | \* Local authorities and urban planning department.\* | \* Being able to understand the possible effects of redevelopment before investing in detailed designs and consultations.\* | \* A simple way to compare different building-height scenarios and understand their impact on surrounding area.\* | \* Medium to high. Management-level staff may have general knowledge, while planning department staff are likely to have more specific knowledge.\* | \* Medium. Most people understand shadows, but may not be familiar with technical concepts such as building massing\* |
+| \* Architects/Urban planners\* | \* Professionals involved in building design and urban development..\* | \* Being able to play with building height while considering their effects on the surrounding environment.\* | \* An interactive model where they can change building heights and visualise the resulting shadows.\* | \* High. They generally have technical knowledge of spatial information and design tools.\* | \* High. They have technical knowledge of building design, massing and urban development.\* |
 
 **Summary of the user requirements: what are the expected outcomes and measurements?**
 
-_Note_: this is not related to the performance of the Digital Twin nor to the quality of your work. Think of what are the users expectations and what are the things they want to see in the Digital Twin.
+*Note*: this is not related to the performance of the Digital Twin nor to the quality of your work. Think of what are the users expectations and what are the things they want to see in the Digital Twin.
 
-_Your answer here._
+\_The main expectation of the Digital Twin is to help users understand how changes in the height of the ITC Hotel influence sunlight exposure in the surrounding area. Users should be able to explore different redevelopment scenarios and visually compare their effects on nearby buildings and open spaces. The current prototype will include a 3D visualisation of the ITC Hotel and its surroundings, an interactive slider to adjust the building height, and date and time controls to observe shadow changes throughout the day and across different seasons. Users will also be able to switch between different building-height scenarios (Scenario A, B and C) and observe how the shadow patterns differ.
+
+In future developments, the Digital Twin could include features such as automatically highlighting affected buildings and open spaces, counting the affected areas, comparing two scenarios side by side, and calculating indicators such as shadow duration and shadowed area in square metres. It could also allow users to modify building shapes, layouts and greenery and explore other environmental factors such as wind, noise and temperature. Overall, the expected outcome is a simple decision-support tool that allows the municipality to visualise and compare redevelopment options and better understand their potential impacts on the surrounding environment before proceeding with detailed design work.\_
 
 **How will you measure these outcomes?**
 
 Define a few SMART indicators. Each indicator must be Specific, Measurable, Achievable, Realistic and Timely.
 
 | Indicator name | Description | Unit of measurement | Frequency |
-| --- | --- | --- | --- |
-| _Example: Shaded sidewalks_ | _Sidewalk in shade at 15:00, measured with a 3D GIS shadow analysis._ | _% of sidewalk length_ | _Monthly_ |
-| _Indicator 1_ | _Your answer here._ | _Your answer here._ | _Your answer here._ |
-| _Indicator 2_ | _Your answer here._ | _Your answer here._ | _Your answer here._ |
+|----|----|----|----|
+| *Example: Shaded sidewalks* | *Sidewalk in shade at 15:00, measured with a 3D GIS shadow analysis.* | *% of sidewalk length* | *Monthly* |
+| \* Building height\* | \* Shows the height of the ITC Hotel in each scenario.\* | \* Metres (m)\* | \* Whenever the slider is changed\* |
+| \* Shadow presence\* | \* Shows which surrounding buildings and open spaces are covered by shadows.\* | \* Visual observation\* | \* For each scenario.\* |
+| \* Shadow changes\* | \* Shows how the shadow pattern changes when the building height is increased or decreased.\* | \* Visual comparison\* | \* For each scenario.\* |
 
 Add as many indicators as you need.
 
@@ -78,8 +87,9 @@ Add as many indicators as you need.
 Explain which data you need, whether it is available, and whether it is open source or proprietary.
 
 | Data needed | Purpose in the Digital Twin | Available? (yes / no / partly) | Open source or proprietary | Source and link | How you will collect or access it |
-| --- | --- | --- | --- | --- | --- |
-| _Dataset_ | _Your answer here._ | _Your answer here._ | _Your answer here._ | _Your answer here._ | _Your answer here._ |
+|----|----|----|----|----|----|
+| \* 3D building data (3DBAG)\* | \* Provides the 3D geometry and height of the ITC Hotel and surrounding buildings.\* | \* Yes\* | \* Open\* | \* PDOK: <https://www.pdok.nl/introductie/-/article/3d-basisvoorziening-1>\* | \* Download the building data for the study area and use it in QGIS and Cesium.\* |
+| \* Streets and open spaces\* | \* Helps identify roads, public spaces and other surrounding areas for visualisation and shadow analysis.\* | \* Yes\* | \* Open\* | *Open streetmap: <https://www.openstreetmap.org/export#map=12/52.2276/6.8685>* | \* Download the required area and import the data into QGIS and export them for use in Cesium.\* |
 
 Add as many datasets as you need.
 
@@ -87,42 +97,61 @@ Add as many datasets as you need.
 
 ### 3.1 How can the data interact with each other?
 
-_Your answer here._
+- 3DBAG provides the existing 3D buildings, including their locations, footprints and heights. It will be used to represent the ITC Hotel and the surrounding buildings. OpenStreetMap provides additional information about the surroundings, such as roads, parks, squares and pedestrian areas. These features will help identify the public spaces where changes in shadows can be observed. The two datasets will be prepared in QGIS and brought together in CesiumJS to create a 3D representation of the study area. The existing ITC Hotel will be modified to create different building-height scenarios, while the surrounding buildings remain unchanged.\*
 
 ### 3.2 How can you process the data?
 
-_Your answer here._
+\_1) Define the study area. The study area will cover the ITC Hotel and its surroundings within an initial 500 m buffer, including nearby buildings, roads and open spaces.
+
+2)  Collect and prepare the data. Download 3DBAG building data for the study area and open it in QGIS to check the building footprints, geometry and height information. Identify the ITC Hotel and note its footprint and existing height. Roads, parks, squares and pedestrian areas will be downloaded from OpenStreetMap using QuickOSM or the OSM website. The OSM layers will then be clipped to the study area and exported as GeoJSON files for use in Cesium.
+3)  Prepare the 3D scene. Upload the 3DBAG building data to Cesium ion and add the OSM roads and open spaces to the CesiumJS scene. Check that all layers are correctly aligned and positioned. Create a separate editable 3D model of the ITC Hotel using its footprint and existing height.
+4)  Create different building scenarios. Different building-height scenarios can be added to the 3D scene to represent possible redevelopment options. These may include the existing ITC Hotel, a reduced-height version and a scenario where the building is removed. The surrounding buildings will remain unchanged so that the effects of each scenario can be compared.
+5)  Visualise shadows. Enable the shadow function in CesiumJS and use date and time controls to set the sun position. Apply the same sunlight conditions to each scenario and observe how the shadows change. Identify the surrounding buildings, roads and open spaces affected by overshadowing.
+6)  Create an interactive comparison. Add a height slider or scenario selector to allow users to change the ITC Hotel's height and switch between scenarios. This will help compare shadow patterns and understand the potential effects of different redevelopment options on surrounding public spaces. \_
 
 ### 3.3 Flowchart
 
+**Link for access:** \_ <https://mermaid.ai/app/projects/485a044c-0a79-4a36-b777-0e8c3056852a/diagrams/f10959ce-2b29-4f0e-8d6b-5e578ceee61c/share/invite/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJkb2N1bWVudElEIjoiZjEwOTU5Y2UtMmIyOS00ZjBlLThkNmItNWU1NzhjZWVlNjFjIiwiYWNjZXNzIjoiVmlldyIsInB1cnBvc2UiOiJzaGFyZS1pbnZpdGUiLCJpYXQiOjE3OTcyMDg2ODEsImV4cCI6MTc5OTgwMDY4MX0.OygbnomH8UVE44P_fQVDVyprylbcp3C5sniGSzACScE?entryPoint=share-modal> \_
+
 Show the relationships and processes that need to occur in your Digital Twin. Save an image in `figures/` or write the flowchart in [Mermaid](https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/creating-diagrams).
 
+```{=html}
 <!-- Uncomment and update this line to show your image:
 ![Flowchart of the Digital Twin](figures/flowchart.png)
 -->
+```
 
 ### 3.4 Methods and tools
 
 | Step | Method | Tool | Why this choice? |
-| --- | --- | --- | --- |
-| _Processing or visualization step_ | _Your answer here._ | _Your answer here._ | _Your answer here._ |
+|----|----|----|----|
+| \* Data collection\* | \* Download 3D buildings, roads and open spaces.\* | \* 3DBAG and OSM\* | \* Obtain the required spatial data.\* |
+| \* Data preparation\* | \* Check, clip and prepare the datasets\* | \* QGIS\* | \* Prepare data for 3D visualisation.\* |
+| \* 3D visualisation\* | \* Display buildings and surrounding features.\* | \* Cesium ion / CesiumJS\* | \* Create the 3D study area.\* |
+| \* Scenario creation\* | \* Prepare current, reduced-height and removed-building scenarios.\* | \* CesiumJS\* | \* Compare redevelopment options.\* |
+| \* Shadow analysis\* | \* Set date and time and visualise shadows.\* | \* CesiumJS\* | \* Observe shadow changes in surrounding spaces.\* |
+| \* Interactive comparison\* | \* Add a height slider and scenario selector.\* | \* CesiumJS.\* | \* Allow users to explore different options.\* |
 
 ## 4. Insights
 
 ### 4.1 UI mockup
 
+**Link for access:** \_ <https://www.figma.com/design/lAhGL41OTnk7dhK41h0Xjt/Untitled?node-id=0-1&t=ywlNWWxn0jddvUnl-1> \_
+
 Create the mockup by hand, in Figma or with a similar tool, and save an image in `figures/`.
 
+```{=html}
 <!-- Uncomment and update this line to show your image:
 ![UI mockup of the Digital Twin](figures/ui-mockup.png)
 -->
+```
 
 ### 4.2 User interaction and expected outcomes
 
 **How does the user interact with the Digital Twin?**
 
-_Your answer here._
+- The user can open the Digital Twin viewer to see the ITC Hotel and its surroundings in 3D and navigate the scene by zooming and rotating. They can select an existing scenario or click on Add Scenario to create a new redevelopment option by entering a different building height. The scenario can then be saved and compared with the existing situation. Users can also select a date and time to set the sunlight conditions and observe how shadows change on surrounding buildings, streets and open spaces. Finally, they can switch between saved scenarios to compare their effects and understand which option provides better sunlight exposure in the surrounding area.\*
 
 **What are the expected outcomes?**
 
-_Your answer here._
+- The expected outcome is an interactive Digital Twin that helps users understand how changing the ITC Hotel's height affects shadows in the surrounding area. Users will be able to identify affected buildings, streets and open spaces and compare different redevelopment options, including the existing building, reduced height, removal and their own scenarios. This will help the municipality understand the possible effects of different building-height options and support future redevelopment decisions. The prototype can later be extended with quantitative indicators, such as shadow duration, and other environmental factors.\*
