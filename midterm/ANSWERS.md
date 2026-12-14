@@ -4,7 +4,7 @@ editor_options: markdown: wrap: sentence ---
 
 # Midterm Assignment – Answer Sheet
 
-**Student name:** \* Sonika Pote Shrestha \* **Date:** *submission date*
+**Student name:** \* Sonika Pote Shrestha \* **Date:** *16/12/2026*
 
 ## Preparation: existing Digital Twins
 
