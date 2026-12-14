@@ -1,9 +1,6 @@
----
+------------------------------------------------------------------------
 
-editor_options: 
-  markdown: 
-    wrap: sentence
----
+editor_options: markdown: wrap: sentence ---
 
 # Exercises – Answer Sheet
 

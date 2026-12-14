@@ -49,13 +49,13 @@ editor_options: markdown: wrap: sentence ---
 
 **What questions can your Digital Twin answer?**
 
-- The Digital Twin aims to examine:
+The Digital Twin aims to examine:
 
-- how changes in the height of the ITC Hotel affect shadows in the surrounding area, including nearby buildings and open spaces.
+- How changes in the height of the ITC Hotel affect shadows in the surrounding area?
 
-- Compare different building-height scenarios to understand how the extent of overshadowing changes when the building height is increased or reduced.
+- Compare different building-height scenarios to understand how shadowing changes when the building height is increased or decreased.
 
-- Identify which scenario provides better sunlight exposure and support the municipality in decision making.\*
+- Which scenario provides acceptable sunlight exposure in the surrounding?\*
 
 **Who are your target audience and stakeholders?**
 
@@ -63,7 +63,7 @@ Add one row for each stakeholder.
 
 | Stakeholder | Who are they? | What would make them happy? | What do they demand from a Digital Twin? | Geoinformation literacy (low / medium / high) | Domain knowledge of the theme (low / medium / high) |
 |------------|------------|------------|------------|------------|------------|
-| \* Municipality\* | \* Local authorities and urban planning department.\* | \* Being able to understand the possible effects of redevelopment before investing in detailed designs and consultations.\* | \* A simple way to compare different building-height scenarios and understand their impact on surrounding area.\* | \* Medium to high. Management-level staff may have general knowledge, while planning department staff are likely to have more specific knowledge.\* | \* Medium. Most people understand shadows, but may not be familiar with technical concepts such as building massing\* |
+| \* Municipality\* | \* Local authorities and urban planning department.\* | \* Being able to understand the possible effects of building height in its surrounding before investing in detailed designs and consultations.\* | \* A simple way to compare different building-height scenarios and understand their impact on surrounding area.\* | \* Medium to high. Management-level staff may have general knowledge, while planning department staff are likely to have more specific knowledge.\* | \* Medium. Most people understand shadows, but may not be familiar with technical concepts such as forms, massing\* |
 | \* Architects/Urban planners\* | \* Professionals involved in building design and urban development..\* | \* Being able to play with building height while considering their effects on the surrounding environment.\* | \* An interactive model where they can change building heights and visualise the resulting shadows.\* | \* High. They generally have technical knowledge of spatial information and design tools.\* | \* High. They have technical knowledge of building design, massing and urban development.\* |
 
 **Summary of the user requirements: what are the expected outcomes and measurements?**
@@ -72,7 +72,9 @@ Add one row for each stakeholder.
 
 \_The main expectation of the Digital Twin is to help users understand how changes in the height of the ITC Hotel influence sunlight exposure in the surrounding area. Users should be able to explore different redevelopment scenarios and visually compare their effects on nearby buildings and open spaces. The current prototype will include a 3D visualisation of the ITC Hotel and its surroundings, an interactive slider to adjust the building height, and date and time controls to observe shadow changes throughout the day and across different seasons. Users will also be able to switch between different building-height scenarios (Scenario A, B and C) and observe how the shadow patterns differ.
 
-In future developments, the Digital Twin could include features such as automatically highlighting affected buildings and open spaces, counting the affected areas, comparing two scenarios side by side, and calculating indicators such as shadow duration and shadowed area in square metres. It could also allow users to modify building shapes, layouts and greenery and explore other environmental factors such as wind, noise and temperature. Overall, the expected outcome is a simple decision-support tool that allows the municipality to visualise and compare redevelopment options and better understand their potential impacts on the surrounding environment before proceeding with detailed design work.\_
+In future developments, the Digital Twin could include features such as automatically highlighting affected buildings and open spaces, counting the affected areas, comparing two scenarios side by side. It could also allow users to modify building shapes, layouts and greenery and explore other environmental factors such as wind, noise and temperature.
+
+Overall, the **expected outcome is a simple decision-support tool that allows the municipality to visualise and compare redevelopment options** and better understand their potential impacts on the surrounding environment before proceeding with detailed design work.\_
 
 **How will you measure these outcomes?**
 
@@ -105,19 +107,19 @@ Add as many datasets as you need.
 ### 3.1 How can the data interact with each other?
 
 - 3DBAG provides the existing 3D buildings, including their locations, footprints and heights. It will be used to represent the ITC Hotel and the surrounding buildings.
-- OpenStreetMap provides additional information about the surroundings, such as roads, parks, squares and pedestrian areas. These features will help identify the public spaces where changes in shadows can be observed.
+- OpenStreetMap provides additional information about the surroundings, such as roads, and public places. These features will help identify shadow changes.
 - The two datasets will be added in CesiumJS/Cesiumion to create a 3D representation of the study area.
 - The existing ITC Hotel will be modified to create different building-height scenarios, while the surrounding buildings remain unchanged.\*
 
 ### 3.2 How can you process the data?
 
-\_1) Define the study area. The study area will cover the ITC Hotel and its surroundings within an initial 500 m buffer, including nearby buildings, roads and open spaces.
+\_1) **Define the study area**: The study area will cover the ITC Hotel and its surroundings within an initial 500 m buffer, including nearby buildings, roads and open spaces.
 
-2)  Collect and prepare the data. Download 3DBAG building data for the study area and open it in QGIS to check the building footprints, geometry and height information. Identify the ITC Hotel and note its footprint and existing height. Roads, parks, squares and pedestrian areas will be downloaded from OpenStreetMap using QuickOSM or the OSM website. The OSM layers will then be clipped to the study area and exported as GeoJSON files for use in Cesium.
-3)  Prepare the 3D scene. Upload the 3DBAG building data to Cesium ion and add the OSM roads and open spaces to the CesiumJS scene. Check that all layers are correctly aligned and positioned. Create a separate editable 3D model of the ITC Hotel using its footprint and existing height.
-4)  Create different building scenarios. Different building-height scenarios can be added to the 3D scene to represent possible redevelopment options. These may include the existing ITC Hotel, a reduced-height version and a scenario where the building is removed. The surrounding buildings will remain unchanged so that the effects of each scenario can be compared.
-5)  Visualise shadows. Enable the shadow function in CesiumJS and use date and time controls to set the sun position. Apply the same sunlight conditions to each scenario and observe how the shadows change. Identify the surrounding buildings, roads and open spaces affected by overshadowing.
-6)  Create an interactive comparison. Add a height slider or scenario selector to allow users to change the ITC Hotel's height and switch between scenarios. This will help compare shadow patterns and understand the potential effects of different redevelopment options on surrounding public spaces. \_
+2)  **Collect and prepare the data:** Download 3DBAG building data for the study area. Identify the ITC Hotel and note its footprint and existing height. Roads, and public areas will be downloaded from OpenStreetMap using either QuickOSM or the OSM website. The OSM layers will then be clipped to the study area and exported as GeoJSON files for use in Cesium.
+3)  **Prepare the 3D scene:** Upload the 3DBAG building data to Cesium ion and add the OSM roads and open spaces to the CesiumJS scene. Check that all layers are correctly aligned and positioned. Create a separate editable 3D model of the ITC Hotel using its footprint and existing height.
+4)  **Create different building scenarios**: Different building-height scenarios will be added to the 3D scene to represent possible redevelopment options. These may include the existing ITC Hotel, a reduced-height version and a scenario where the building is removed. The surrounding buildings will remain unchanged so that the effects of each scenario can be compared.
+5)  **Visualise shadows**: Enable the shadow function in CesiumJS and use date and time controls to set the sun position. Apply the same sunlight conditions to each scenario and observe how the shadows change. Identify the surrounding buildings, roads and open spaces affected by shadowing.
+6)  **Create an interactive comparison**: Add a height slider or scenario selector to allow users to change the ITC Hotel's height and switch between scenarios. This will help compare shadow patterns and understand the potential effects of different redevelopment options on surrounding public spaces. \_
 
 ### 3.3 Flowchart
 
@@ -160,16 +162,17 @@ Create the mockup by hand, in Figma or with a similar tool, and save an image in
 
 **How does the user interact with the Digital Twin?**
 
-- The user can open the Digital Twin viewer to see the ITC Hotel and its surroundings in 3D:
-- navigate the scene by zooming and rotating.
+The user can open the Digital Twin viewer to see the ITC Hotel and its surroundings in 3D:
+
+- Navigate the scene by zooming and rotating.
 - Select an scenario and Add Scenario to create a new redevelopment option by entering a different building height. The scenario can then be saved.
 - Comparewith different scenarios.
 - Select a date and time to set the sunlight conditions and observe how shadows change on surrounding buildings, streets and open spaces.
-- Switch between saved scenarios to compare their effects and understand which option provides better sunlight exposure in the surrounding area.\*
+- Switch between saved scenarios to compare their effects \*
 
 **What are the expected outcomes?**
 
 - The expected outcome is an interactive Digital Twin that helps users understand how changing the ITC Hotel's height affects shadows in the surrounding area.
-- Users will be able to identify affected buildings, streets and open spaces and compare different redevelopment options.
+- Users will be able to visually identify changes and compare different redevelopment options.
 - Provide a tool for the municipality to support future redevelopment decisions before designing.
 - The prototype can later be extended with quantitative indicators, such as shadow duration, and other environmental factors.\*
