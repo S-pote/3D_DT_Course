@@ -31,8 +31,9 @@ editor_options: markdown: wrap: sentence ---
 | What questions can it answer? | \* It can answer which urban layouts and building arrangements affect the amount of shadow cast on nearby open spaces and which type of open space (small, courtyard, large) is more affected by overshadowing in this example.\* |
 | What is positive? | \* The positive aspect is that it compares overshadowing with building density and the characteristics of open spaces. By analysing more than 150 open spaces, it identifies relationships between urban form and sunlight availability.\* |
 | What would you have done differently? | \* I would have selected several dates throughout the year. This would help show seasonal variations in sunlight and provide a more complete yearly overview.\* |
-| Who are the target audience and stakeholders? | \* The main target audience is the town officials, elected representatives and local residents who need to understand and evaluate the proposed development scenarios. The stakeholders involved include the Town of Morrisville, Houseal Lavigne (the urban-planning consulting firm), the development community and local residents \* |
-| How are outcomes measured? | \* The study uses 3D building models in Revit and its Solar studies tool to simulate shadows on 21 March, from 8 AM to 6 PM, at 30-minute intervals. Outcomes are measured by the number of hours of direct sunlight and the percentage of each open space receiving sunlight. The results are also compared with BRE(Building Research Establishment) guidance, which recommends that at least 50% of an open space should receive at least two hours of sunlight.\* |
+| Who are the target audience and stakeholders? | \* The paper does not explicitly mention the target audience. However, themain target audience appears to be architects and urban planners. Other
+relevant stakeholders include local authorities, property developers and residents who use the open spaces.\* |
+| w are outcomes measured? | \* The study uses 3D building models in Revit and its Solar studies tool to simulate shadows on 21 March, from 8 AM to 6 PM, at 30-minute intervals. Outcomes are measured by the number of hours of direct sunlight and the percentage of each open space receiving sunlight. The results are also compared with BRE(Building Research Establishment) guidance, which recommends that at least 50% of an open space should receive at least two hours of sunlight.\* |
 
 ## 1. Decision Making
 
@@ -109,7 +110,8 @@ Add as many datasets as you need.
 - 3DBAG provides the existing 3D buildings, including their locations, footprints and heights. It will be used to represent the ITC Hotel and the surrounding buildings.
 - OpenStreetMap provides additional information about the surroundings, such as roads, and public places. These features will help identify shadow changes.
 - The two datasets will be added in CesiumJS/Cesiumion to create a 3D representation of the study area.
-- The existing ITC Hotel will be modified to create different building-height scenarios, while the surrounding buildings remain unchanged.\*
+- The existing ITC Hotel model will be replaced by an editable 3D representation for creating alternative height scenarios. The surrounding buildings will remain unchanged.
+- CesiumJS will provide the 3D visualisation, building-height controls, scenario selection and shadow visualisation.\*
 
 ### 3.2 How can you process the data?
 
