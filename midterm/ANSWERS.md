@@ -206,13 +206,13 @@ The user can open the Digital Twin viewer to see the ITC Hotel and its surroundi
 
 - Navigate the scene by zooming and rotating.
 - Select an scenario and Add Scenario to create a new redevelopment option by entering a different building height. The scenario can then be saved.
-- Comparewith different scenarios.
+- Compare with different scenarios.
 - Select a date and time to set the sunlight conditions and observe how shadows change on surrounding buildings, streets and open spaces.
 - Switch between saved scenarios to compare their effects \*
 
 **What are the expected outcomes?**
 
-- The expected outcome is an interactive Digital Twin that helps users understand how changing the ITC Hotel's height affects shadows in the surrounding area.
-- Users will be able to visually identify changes and compare different redevelopment options.
-- Provide a tool for the municipality to support future redevelopment decisions before designing.
-- The prototype can later be extended with quantitative indicators, such as shadow duration, and other environmental factors.\*
+- Visualise the ITC Hotel and surrounding buildings in 3D using 3DBAG data and open street map data.
+- Create an adjustable 3D model of the ITC Hotel that allows users to change building height and compare existing, reduced-height and removal scenarios.
+- Visualise shadow changes on surrounding.
+- Provide visual information to support municipal redevelopment decisions.\*
