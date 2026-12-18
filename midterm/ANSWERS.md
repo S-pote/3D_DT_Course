@@ -15,11 +15,11 @@ editor_options: markdown: wrap: sentence ---
 +-----------------------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
 | Question                                      | Answer                                                                                                                                                                                                                                                                                                                                                                                                                                                      |
 +===============================================+=============================================================================================================================================================================================================================================================================================================================================================================================================================================================+
-| What is the goal of the Digital Twin?         | \* The goal of the digital twin is to help the Town of Morrisville decide how to develop its Town Centre. It is created to visualise and compare two different development scenarios so that town officials and residents could make informed decisions.\*                                                                                                                                                                                                  |
+| What is the goal of the Digital Twin?         | \* To help the Town of Morrisville decide how to develop its Town Centre. It is created to visualise and compare two different development scenarios so that town officials and residents could make informed decisions.\*                                                                                                                                                                                                                                  |
 +-----------------------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
-| What questions can it answer?                 | \* It can answer how different development scenarios would look in 3D and help compare low-density and high-density development. It can also provide information about building heights, land-use areas, floor area ratio (FAR), number of housing units, parking requirements, development costs and potential population.\*                                                                                                                               |
+| What questions can it answer?                 | \* How different development scenarios would look in 3D and help compare low-density and high-density development. It can also provide information about building heights, land-use areas, floor area ratio (FAR), number of housing units, parking requirements, development costs and potential population.\*                                                                                                                                             |
 +-----------------------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
-| What is positive?                             | \* The positive aspect is that the digital twin allows users to visualise and compare different development scenarios before construction. It combines 3D models with quantitative information and provides an interactive viewer where residents and town officials can explore the proposed developments. It also helped the town reach an agreement on its future development.\*                                                                         |
+| What is positive?                             | \* Allows users to visualise and compare different development scenarios before construction. It combines 3D models with quantitative information and provides an interactive viewer where residents and town officials can explore the proposed developments. It also helped the town reach an agreement on its future development.\*                                                                                                                      |
 +-----------------------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
 | What would you have done differently?         | \* I would have included additional environmental indicators, such as sunlight, shadows to understand how different development scenarios could affect the surrounding environment. These aspects were not specifically included in the indicators described in the case study.\*                                                                                                                                                                           |
 +-----------------------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
@@ -32,23 +32,21 @@ editor_options: markdown: wrap: sentence ---
 
 **Link for access:** \_ <https://www.researchgate.net/publication/397943584_Sunlight_as_a_common_good_A_comparative_study_of_the_overshadowing_of_public_spaces_adjacent_to_contemporary_multifamily_housing_developments_based_on_the_Wroclaw_example> \_
 
-+---------------------------------------------------------------------------------------------------------------+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
-| Question                                                                                                      | Answer                                                                                                                                                                                                                                                                                                                                                                                                                                                                |
-+===============================================================================================================+=======================================================================================================================================================================================================================================================================================================================================================================================================================================================================+
-| What is the goal of the Digital Twin?                                                                         | \* The goal of the digital twin is to analyse overshadowing of open spaces (OSs) by contemporary multifamily residential developments in Poland, based on the example of Wrocław. It aims to identify which types of urban layouts and building arrangements cause more overshadowing.\*                                                                                                                                                                              |
-+---------------------------------------------------------------------------------------------------------------+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
-| What questions can it answer?                                                                                 | \* It can answer which urban layouts and building arrangements affect the amount of shadow cast on nearby open spaces and which type of open space (small, courtyard, large) is more affected by overshadowing in this example.\*                                                                                                                                                                                                                                     |
-+---------------------------------------------------------------------------------------------------------------+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
-| What is positive?                                                                                             | \* The positive aspect is that it compares overshadowing with building density and the characteristics of open spaces. By analysing more than 150 open spaces, it identifies relationships between urban form and sunlight availability.\*                                                                                                                                                                                                                            |
-+---------------------------------------------------------------------------------------------------------------+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
-| What would you have done differently?                                                                         | \* I would have selected several dates throughout the year. This would help show seasonal variations in sunlight and provide a more complete yearly overview.\*                                                                                                                                                                                                                                                                                                       |
-+---------------------------------------------------------------------------------------------------------------+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
-| Who are the target audience and stakeholders?                                                                 | \* The paper does not explicitly mention the target audience. However, themain target audience appears to be architects and urban planners. Other                                                                                                                                                                                                                                                                                                                     |
-+---------------------------------------------------------------------------------------------------------------+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
-| relevant stakeholders include local authorities, property developers and residents who use the open spaces.\* |                                                                                                                                                                                                                                                                                                                                                                                                                                                                       |
-+---------------------------------------------------------------------------------------------------------------+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
-| w are outcomes measured?                                                                                      | \* The study uses 3D building models in Revit and its Solar studies tool to simulate shadows on 21 March, from 8 AM to 6 PM, at 30-minute intervals. Outcomes are measured by the number of hours of direct sunlight and the percentage of each open space receiving sunlight. The results are also compared with BRE(Building Research Establishment) guidance, which recommends that at least 50% of an open space should receive at least two hours of sunlight.\* |
-+---------------------------------------------------------------------------------------------------------------+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
++-----------------------------------------------+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| Question                                      | Answer                                                                                                                                                                                                                                                                                                                                                                                                                                                                |
++===============================================+=======================================================================================================================================================================================================================================================================================================================================================================================================================================================================+
+| What is the goal of the Digital Twin?         | \* To analyse overshadowing of open spaces (OSs) by contemporary multifamily residential developments in Poland, based on the example of Wrocław. It aims to identify which types of urban layouts and building arrangements cause more overshadowing.\*                                                                                                                                                                                                              |
++-----------------------------------------------+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| What questions can it answer?                 | \* Which urban layouts and building arrangements affect the amount of shadow cast on nearby open spaces and which type of open space (small, courtyard, large) is more affected by overshadowing in this example.\*                                                                                                                                                                                                                                                   |
++-----------------------------------------------+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| What is positive?                             | \* It compares overshadowing with building density and the characteristics of open spaces. By analysing more than 150 open spaces, it identifies relationships between urban form and sunlight availability.\*                                                                                                                                                                                                                                                        |
++-----------------------------------------------+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| What would you have done differently?         | \* I would have selected several dates throughout the year. This would help show seasonal variations in sunlight and provide a more complete yearly overview.\*                                                                                                                                                                                                                                                                                                       |
++-----------------------------------------------+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| Who are the target audience and stakeholders? | \* The paper does not explicitly mention the target audience. However, themain target audience appears to be architects and urban planners. Other relevant stakeholders include local authorities, property developers and residents who use the open spaces.\*                                                                                                                                                                                                       |
++-----------------------------------------------+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| w are outcomes measured?                      | \* The study uses 3D building models in Revit and its Solar studies tool to simulate shadows on 21 March, from 8 AM to 6 PM, at 30-minute intervals. Outcomes are measured by the number of hours of direct sunlight and the percentage of each open space receiving sunlight. The results are also compared with BRE(Building Research Establishment) guidance, which recommends that at least 50% of an open space should receive at least two hours of sunlight.\* |
++-----------------------------------------------+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
 
 ## 1. Decision Making
 
@@ -60,16 +58,14 @@ editor_options: markdown: wrap: sentence ---
 
 - Cities are constantly changing. Buildings become old, and sometimes their existing structure, use or position may no longer meet the needs of the city. At such times, redevelopment becomes necessary. However, redevelopment should not only consider the building itself but also its impact on the surrounding area. **This Digital Twin aims to help the municipality understand how changes to an existing building can affect the surrounding built environment, with a particular focus on shadowing.**
 - The is Digital Twin focuses on the **ITC Hotel in Enschede**, which is an older building constructed around the 1970s and one of the taller structures in its surroundings. When the time comes to redevelop this building, the municipality may have to consider different options, such as **renovation, demolition or replacement with a new building**. Before making such decisions, it is useful to understand how different building heights could affect sunlight exposure in the surrounding area. Detailed architectural designs and simulations can be expensive and time-consuming. Therefore, **a simple scenario-based Digital Twin can provide an initial understanding before moving towards detailed design**.
-- **The main goal is to allow the municipality to explore different building-height scenarios and see how the resulting shadows affect nearby buildings and open spaces**. This can help the municipality establish suitable guidelines for future development and help architects understand the surrounding context when preparing their building designs.
+- **The main goal is to allow the municipality to explore different building-height scenarios and see how the resulting shadows affect nearby buildings and open spaces**. This provides an initial understanding before investing in detailed designs and simulations.
 - The overall aim is to encourage redevelopment that considers not only the proposed building but also the surrounding environment, giving different parts of the city a fair opportunity to receive sunlight.\*
 
 **What questions can your Digital Twin answer?**
 
-The Digital Twin aims to examine:
-
 - How changes in the height of the ITC Hotel affect shadows in the surrounding area?
 
-- Compare different building-height scenarios to understand how shadowing changes when the building height is increased or decreased.
+- How do different building-height scenarios change the shadow patterns?
 
 - Which scenario provides acceptable sunlight exposure in the surrounding?\*
 
@@ -99,19 +95,17 @@ Overall, the **expected outcome is a simple decision-support tool that allows th
 
 Define a few SMART indicators. Each indicator must be Specific, Measurable, Achievable, Realistic and Timely.
 
-+-----------------------------+-----------------------------------------------------------------------------------------------+-------------------------+-------------------------------------+
-| Indicator name              | Description                                                                                   | Unit of measurement     | Frequency                           |
-+=============================+===============================================================================================+=========================+=====================================+
-| *Example: Shaded sidewalks* | *Sidewalk in shade at 15:00, measured with a 3D GIS shadow analysis.*                         | *% of sidewalk length*  | *Monthly*                           |
-+-----------------------------+-----------------------------------------------------------------------------------------------+-------------------------+-------------------------------------+
-| \* Building height\*        | \* Shows the height of the ITC Hotel in each scenario.\*                                      | \* Metres (m)\*         | \* Whenever the slider is changed\* |
-+-----------------------------+-----------------------------------------------------------------------------------------------+-------------------------+-------------------------------------+
-| \* Shadow presence\*        | \* Shows which surrounding buildings and open spaces are covered by shadows.\*                | \* Visual observation\* | \* For each scenario.\*             |
-+-----------------------------+-----------------------------------------------------------------------------------------------+-------------------------+-------------------------------------+
-| \* Shadow changes\*         | \* Shows how the shadow pattern changes when the building height is increased or decreased.\* | \* Visual comparison\*  | \* For each scenario.\*             |
-+-----------------------------+-----------------------------------------------------------------------------------------------+-------------------------+-------------------------------------+
-
-Add as many indicators as you need.
++----------------------+-----------------------------------------------------------------------------------------------+-----------------------------------+-------------------------------------+
+| Indicator name       | Description                                                                                   | Unit of measurement               | Frequency                           |
++======================+===============================================================================================+===================================+=====================================+
+| \* Building height\* | \* Shows the height of the ITC Hotel in each scenario.\*                                      | \* Metres (m)\*                   | \* Whenever the slider is changed\* |
++----------------------+-----------------------------------------------------------------------------------------------+-----------------------------------+-------------------------------------+
+| \* Shadow presence\* | \* Shows which surrounding buildings and open spaces are covered by shadows.\*                | \* Visual identification (yes/no) | \* For each scenario.\*             |
+|                      |                                                                                               |                                   |                                     |
+|                      |                                                                                               | \*                                |                                     |
++----------------------+-----------------------------------------------------------------------------------------------+-----------------------------------+-------------------------------------+
+| \* Shadow changes\*  | \* Shows how the shadow pattern changes when the building height is increased or decreased.\* | \* Visual comparison\*            | \* For each scenario.\*             |
++----------------------+-----------------------------------------------------------------------------------------------+-----------------------------------+-------------------------------------+
 
 ## 2. Collection and Interactions
 
@@ -131,18 +125,43 @@ Explain which data you need, whether it is available, and whether it is open sou
 |                               |                                                                                                             |                                |                            |                                                                                | \*                                                                                               |
 +-------------------------------+-------------------------------------------------------------------------------------------------------------+--------------------------------+----------------------------+--------------------------------------------------------------------------------+--------------------------------------------------------------------------------------------------+
 
-Add as many datasets as you need.
+**Data formats and licensing:**
+
+I plan to use GeoPackage (GPKG) or GeoJSON formats as they are supported by both QGIS and Cesium. 3DBAG data is provided under its published open-data licence, while OpenStreetMap data is available under the Open Database Licence (ODbL).
 
 ## 3. Process and Analysis
 
 ### 3.1 How can the data interact with each other?
 
 - 3DBAG provides the existing 3D buildings, including their locations, footprints and heights. It will be used to represent the ITC Hotel and the surrounding buildings.
+
 - OpenStreetMap provides additional information about the surroundings, such as roads, and public places. These features will help identify shadow changes.
+
 - The two datasets will be added in CesiumJS/Cesiumion to create a 3D representation of the study area. For pre processing works Qgis will be used so that CRS is maintained.
+
 - For terrain cesium ion built in imagery will be used.
+
 - The existing ITC Hotel model will be replaced by an editable 3D representation for creating alternative height scenarios. The surrounding buildings will remain unchanged.
+
 - CesiumJS will provide the 3D visualisation, building-height controls, scenario selection and shadow visualisation.\*
+
+### Architecture design
+
+The planned architecture will have four main parts:
+
+• Data: 3DBAG provides 3D building data, while OpenStreetMap provides roads and open spaces.
+
+• Data preparation and storage: QGIS will be used to prepare the OpenStreetMap data. The 3DBAG data will be uploaded directly to Cesium ion. Cesium ion will host the 3D building data.
+
+• Processing and visualisation: CesiumJS will bring the data together to create an interactive 3D view where building height will be able to change and create scenarios. The ITC Hotel will be modelled separately so its height can be changed without changing the surrounding buildings.
+
+• User interface: The municipality will have access to the Digital Twin through a web browser. Users will be able to change the hotel height, select different scenarios and observe the changes in shadows.\*
+
+### Services and standards:
+
+The Digital Twin will use 3D building data hosted on Cesium ion and CesiumJS for 3D visualisation and shadow simulation. The prototype will provide an interactive web-based visualisation for the municipality.
+
+**Cesium ion and CesiumJS** are selected because they support web-based 3D visualisation and allow users to explore the model interactively.\*
 
 ### 3.2 How can you process the data?
 
@@ -156,15 +175,7 @@ Add as many datasets as you need.
 
 ### 3.3 Flowchart
 
-**Link for access:** \_ <https://github.com/S-pote/3D_DT_Course/blob/main/midterm/figures/Flowchart.png> \_
-
-Show the relationships and processes that need to occur in your Digital Twin. Save an image in `figures/` or write the flowchart in [Mermaid](https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/creating-diagrams).
-
-```{=html}
-<!-- Uncomment and update this line to show your image:
-![Flowchart of the Digital Twin](figures/flowchart.png)
--->
-```
+![Flowchart of the Digital Twin](https://raw.githubusercontent.com/S-pote/3D_DT_Course/main/midterm/figures/Flowchart.png)
 
 ### 3.4 Methods and tools
 
@@ -184,19 +195,15 @@ Show the relationships and processes that need to occur in your Digital Twin. Sa
 | \* Interactive comparison\* | \* Add a height slider and scenario selector.\*                      | \* CesiumJS.\*             | \* Allow users to explore different options.\*     |
 +-----------------------------+----------------------------------------------------------------------+----------------------------+----------------------------------------------------+
 
+**3D representation and level of detail**
+
+The Digital Twin will use the available 3D building representation from 3DBAG for the surrounding buildings. A detailed architectural model  is not necessary for this project. The main purpose is to understand how building height affects shadows. Therefore, a simple building mass model will be sufficient and easier to modify for different scenarios.
+
 ## 4. Insights
 
 ### 4.1 UI mockup
 
-**Link for access:** \_ <https://github.com/S-pote/3D_DT_Course/blob/main/midterm/figures/Mockup.png> \_
-
-Create the mockup by hand, in Figma or with a similar tool, and save an image in `figures/`.
-
-```{=html}
-<!-- Uncomment and update this line to show your image:
-![UI mockup of the Digital Twin](figures/ui-mockup.png)
--->
-```
+![UI Mock-up of the Digital Twin](https://raw.githubusercontent.com/S-pote/3D_DT_Course/main/midterm/figures/Mockup.png)
 
 ### 4.2 User interaction and expected outcomes
 
@@ -216,3 +223,33 @@ The user can open the Digital Twin viewer to see the ITC Hotel and its surroundi
 - Create an adjustable 3D model of the ITC Hotel that allows users to change building height and compare existing, reduced-height and removal scenarios.
 - Visualise shadow changes on surrounding.
 - Provide visual information to support municipal redevelopment decisions.\*
+
+### 5 WorkPlan
+
++--------------+------------------------------------------------------------------+
+| Duration     | Activity                                                         |
++==============+==================================================================+
+| *0.5 Day*    | Collect 3DBAG and OSM data and check suitability                 |
++--------------+------------------------------------------------------------------+
+| 2 Days       | Prepare OSM data in QGIS and upload 3DBAG to Cesium ion          |
++--------------+------------------------------------------------------------------+
+| *1 Day*      | Create the 3D scene and check dataset alignment                  |
++--------------+------------------------------------------------------------------+
+| 3 Days       | Create the editable ITC Hotel model                              |
++--------------+------------------------------------------------------------------+
+| 1 day        | Develop building-height scenarios                                |
++--------------+------------------------------------------------------------------+
+| 2 Days       | Implement shadow visualisation and date/time controls            |
++--------------+------------------------------------------------------------------+
+| 5 Days       | Develop the user interface (height slider and scenario selector) |
++--------------+------------------------------------------------------------------+
+| 2 Days       | Test the prototype and compare scenarios                         |
++--------------+------------------------------------------------------------------+
+| *1 Day*      | Fix issues and improve the prototype                             |
++--------------+------------------------------------------------------------------+
+| 2 Days       | Finalise documentation and presentation                          |
++--------------+------------------------------------------------------------------+
+
+**Risk and Fallback**
+
+I may not be able to implement the interactive building-height slider in Cesium. As a fallback, I will create different building-height scenarios (for example, existing height, reduced height and no building) separately and upload them to Cesium.
