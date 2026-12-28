@@ -165,7 +165,7 @@ The Digital Twin will use 3D building data hosted on Cesium ion and CesiumJS for
 
 ### 3.2 How can you process the data?
 
-\_1) **Define the study area**: The study area will cover the ITC Hotel and its surroundings within an initial 500 m buffer, including nearby buildings, roads and open spaces.
+\_1) **Define the study area**: The study area will cover the ITC Hotel and its surroundings within an initial 200-500 m buffer, including nearby buildings, roads and open spaces.
 
 2)  **Collect and prepare the data:** Download 3DBAG building data for the study area. Identify the ITC Hotel and note its footprint and existing height. Roads, and public areas will be downloaded from OpenStreetMap using either QuickOSM or the OSM website. The OSM layers will then be clipped to the study area and exported as GeoJSON files for use in Cesium.
 3)  **Prepare the 3D scene:** Upload the 3DBAG building data to Cesium ion and add the OSM roads and open spaces to the CesiumJS scene. Check that all layers are correctly aligned and positioned. Create a separate editable 3D model of the ITC Hotel using its footprint and existing height.

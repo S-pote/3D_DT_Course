@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ITC Hotel shadow scenarios</title>
+<script src="https://cesium.com/downloads/cesiumjs/releases/1.139/Build/Cesium/Cesium.js"></script>
+<link href="https://cesium.com/downloads/cesiumjs/releases/1.139/Build/Cesium/Widgets/widgets.css" rel="stylesheet">
+<style>
+  html,body,#map{margin:0;height:100%}
+  #panel{position:absolute;top:10px;left:10px;width:250px;max-height:calc(100% - 60px);overflow:auto;
+    background:#14323f;color:#fff;padding:14px;font:14px system-ui,sans-serif;border-left:4px solid #f2b134}
+  h1{font-size:16px;margin:0 0 10px}
+  label{display:block;margin-top:10px}
+  input,button{font:inherit;box-sizing:border-box}
+  input[type=range],input[type=date]{width:100%}
+  button{margin:4px 4px 0 0;padding:4px 8px;cursor:pointer}
+  button[aria-pressed=true]{background:#f2b134}
+  #height{font-size:28px}
+</style>
+</head>
+<body>
+<div id="map"></div>
+<div id="panel">
+  <h1>ITC Hotel shadow scenarios</h1>
+  <div id="height"></div>
+  <label>Building height<input id="slider" type="range" min="5" max="100" step="1"></label>
+  <div id="scenarios"></div>
+  <label>Name<input id="name" placeholder="e.g. Scenario D"></label>
+  <button id="save">Save scenario</button>
+  <label>Date<input id="date" type="date" value="2026-06-21"></label>
+  <label>Time <span id="clock"></span><input id="time" type="range" min="6" max="21" step="0.25" value="12"></label>
+</div>
+
+<script type="module">
+// 1. Fill in your own values
+Cesium.Ion.defaultAccessToken = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJub25jZSI6IkNHRDk0MnNiNHN6Z0RwV04iLCJqdGkiOiI1NGU3ZjgwZS1iYTBlLTQ1ODEtOTlkMi02ZWRkY2MxYmQwOWYiLCJpZCI6NTY4MTE4LCJzdWIiOiJTX3BvdGVzaHJlc3RoYSIsImlzcyI6Imh0dHBzOi8vYXBpLmNlc2l1bS5jb20iLCJhdWQiOiJTX3BvdGVzaHJlc3RoYV9kZWZhdWx0IiwiaWF0IjoxNzk4MzM0NDY0fQ.ynWsS-5XTxrwwMVlt0ZjA5ZUuSbCIbqrSxJjuY-PEC4";
+const ITC_ID =6273797;           // only_ITC_3dtiles
+const SURROUNDINGS_ID = 6273796;  // Except_ITC_3dtiles
+const OSM_IDS = [];         // optional GeoJSON assets (roads, open spaces)
+
+const ORIGINAL = 46;        // existing height in metres
+const BASE = Cesium.Cartesian3.fromDegrees(6.891145, 52.217702, 82.39);
+const $ = (id) => document.getElementById(id);
+
+const viewer = new Cesium.Viewer("map", {
+  terrain: Cesium.Terrain.fromWorldTerrain(),
+  shadows: true,
+  terrainShadows: Cesium.ShadowMode.RECEIVE_ONLY,
+  animation: false,
+  timeline: false,
+});
+viewer.scene.globe.enableLighting = true;
+viewer.shadowMap.size = 4096;
+viewer.shadowMap.softShadows = true;
+viewer.shadowMap.maximumDistance = 2000;
+
+async function addTiles(id) {
+  const t = await Cesium.Cesium3DTileset.fromIonAssetId(id);
+  t.shadows = Cesium.ShadowMode.ENABLED;
+  return viewer.scene.primitives.add(t);
+}
+
+const itc = await addTiles(ITC_ID);
+await addTiles(SURROUNDINGS_ID);
+for (const id of OSM_IDS) {
+  const resource = await Cesium.IonResource.fromAssetId(id);
+  viewer.dataSources.add(await Cesium.GeoJsonDataSource.load(resource, {
+    clampToGround: true,
+    stroke: Cesium.Color.WHITE,
+    fill: Cesium.Color.GREEN.withAlpha(0.3),
+  }));
+}
+
+const toWorld = Cesium.Transforms.eastNorthUpToFixedFrame(BASE);
+const toLocal = Cesium.Matrix4.inverse(toWorld, new Cesium.Matrix4());
+
+// Height 0 means the building is removed
+function setHeight(h) {
+  itc.show = h > 0;
+  if (h > 0) {
+    const scale = Cesium.Matrix4.fromScale(new Cesium.Cartesian3(1, 1, h / ORIGINAL));
+    const m = Cesium.Matrix4.multiply(toWorld, scale, new Cesium.Matrix4());
+    itc.modelMatrix = Cesium.Matrix4.multiply(m, toLocal, m);
+    $("slider").value = h;
+  }
+  $("height").textContent = h > 0 ? h + " m" : "Removed";
+  for (const b of $("scenarios").children) b.setAttribute("aria-pressed", Number(b.dataset.h) === h);
+}
+
+function addScenario(name, h) {
+  const b = document.createElement("button");
+  b.textContent = name + (h ? ` (${h} m)` : "");
+  b.dataset.h = h;
+  b.onclick = () => setHeight(h);
+  $("scenarios").appendChild(b);
+}
+
+addScenario("A existing", ORIGINAL);
+addScenario("B reduced", 30);
+addScenario("C removed", 0);
+
+let saved = [];
+try { saved = JSON.parse(localStorage.getItem("itcScenarios")) || []; } catch {}
+saved.forEach((s) => addScenario(s.name, s.h));
+
+$("save").onclick = () => {
+  const s = { name: $("name").value.trim() || "Saved", h: itc.show ? Number($("slider").value) : 0 };
+  saved.push(s);
+  try { localStorage.setItem("itcScenarios", JSON.stringify(saved)); } catch {}
+  addScenario(s.name, s.h);
+  setHeight(s.h);
+};
+
+function setSun() {
+  if (!$("date").value) return;
+  const t = Number($("time").value);
+  const hhmm = String(Math.floor(t)).padStart(2, "0") + ":" + String((t % 1) * 60).padStart(2, "0");
+  $("clock").textContent = hhmm;
+  // Uses your computer's time zone, so Dutch time on a Dutch computer
+  viewer.clock.currentTime = Cesium.JulianDate.fromDate(new Date(`${$("date").value}T${hhmm}`));
+  viewer.clock.shouldAnimate = false;
+}
+
+$("slider").oninput = () => setHeight(Number($("slider").value));
+$("date").oninput = $("time").oninput = setSun;
+
+setSun();
+setHeight(ORIGINAL);
+viewer.camera.flyToBoundingSphere(new Cesium.BoundingSphere(BASE, 150), {
+  offset: new Cesium.HeadingPitchRange(0, Cesium.Math.toRadians(-45), 500),
+});
+</script>
+</body>
+</html>
